@@ -1,5 +1,7 @@
 # Before You Poll with LLMs: A Deliberative Diagnostic Framework
 
+[![DOI](https://zenodo.org/badge/1351909624.svg)](https://doi.org/10.5281/zenodo.22184355)
+
 Response data and experiment registry for the paper *Before You Poll with LLMs:
 A Deliberative Diagnostic Framework* (EMNLP 2026 Main Conference).
 
